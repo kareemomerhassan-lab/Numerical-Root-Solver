@@ -1,4 +1,3 @@
-/*Add the functions for the methods, and a function that displays all the thingies*/
 
 #include <stdio.h>
 #include <math.h>
